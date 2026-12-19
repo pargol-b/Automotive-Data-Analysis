@@ -1,4 +1,7 @@
 # 🚗 Automotive Performance & Price Analysis
+## 📁 Dashboard Preview
+
+[View Dashboard (PDF)](Automotive%20Performance%20%26%20Price%20Analysis.pdf)
 
 
 ## 📌 Project Overview
